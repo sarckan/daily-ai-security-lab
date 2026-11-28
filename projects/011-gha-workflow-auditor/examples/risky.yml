@@ -1,0 +1,19 @@
+name: PR triage
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+permissions: write-all
+jobs:
+  triage:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: some-org/label-bot@main
+      - name: Greet
+        run: echo "Thanks for ${{ github.event.pull_request.title }}"
+      - name: Install tool
+        run: curl -sSL https://example.com/install.sh | bash
+      - name: Debug
+        run: echo "token=${{ secrets.DEPLOY_TOKEN }}"

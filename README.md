@@ -18,6 +18,7 @@ Each project lives in its own folder under [`projects/`](projects/) with source 
 | 008 | 2026-11-25 | [Dockerfile Hardening Linter](projects/008-dockerfile-hardening-linter/) | Python Tooling | Offline Dockerfile linter that flags root users, floating :latest images, curl-pipe-shell installers, disabled TLS checks, secrets in ENV/ARG and more, with line numbers and a 0-100 risk score. |
 | 009 | 2026-11-26 | [System Prompt Leak Detector](projects/009-system-prompt-leak-detector/) | AI/ML | Scores chatbot responses for system-prompt leakage using canary tokens, verbatim word runs, 5-gram shingle overlap and char n-gram TF-IDF cosine, with a 0-100 leak score and CI exit codes. |
 | 010 | 2026-11-27 | [Password Strength Auditor](projects/010-password-strength-auditor/) | Security | Estimates attacker guesses by finding common passwords, l33t words, keyboard walks, sequences, repeats, dates and personal info, then picks the cheapest decomposition with dynamic programming; 0-4 score, crack times and policy warnings. |
+| 011 | 2026-11-28 | [GitHub Actions Workflow Auditor](projects/011-gha-workflow-auditor/) | Python Tooling | Offline linter for CI workflows that flags unpinned actions, script injection from PR titles, pwn-request checkouts, write-all tokens, echoed secrets, curl-pipe-shell and self-hosted runners on PRs, with line numbers and a 0-100 risk score. |
 
 ## Running any project
 
