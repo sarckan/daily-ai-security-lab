@@ -1,0 +1,1 @@
+Content-Security-Policy: default-src 'self'; script-src 'nonce-r4nd0m' 'strict-dynamic' 'unsafe-inline' https:; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; report-to csp-endpoint

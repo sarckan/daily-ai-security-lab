@@ -20,6 +20,7 @@ Each project lives in its own folder under [`projects/`](projects/) with source 
 | 010 | 2026-11-27 | [Password Strength Auditor](projects/010-password-strength-auditor/) | Security | Estimates attacker guesses by finding common passwords, l33t words, keyboard walks, sequences, repeats, dates and personal info, then picks the cheapest decomposition with dynamic programming; 0-4 score, crack times and policy warnings. |
 | 011 | 2026-11-28 | [GitHub Actions Workflow Auditor](projects/011-gha-workflow-auditor/) | Python Tooling | Offline linter for CI workflows that flags unpinned actions, script injection from PR titles, pwn-request checkouts, write-all tokens, echoed secrets, curl-pipe-shell and self-hosted runners on PRs, with line numbers and a 0-100 risk score. |
 | 012 | 2026-11-29 | [Dataset Poisoning Detector](projects/012-dataset-poisoning-detector/) | AI/ML | Audits a labelled text CSV before training for backdoor trigger tokens, conflicting duplicates and label-flip suspects using TF-IDF k-NN votes, with row numbers and a 0-100 risk score. |
+| 013 | 2026-11-30 | [CSP Header Auditor](projects/013-csp-header-auditor/) | Security | Offline Content-Security-Policy auditor that flags 'unsafe-inline'/'unsafe-eval' scripts, wildcard and CDN-gadget sources, missing object-src/base-uri/frame-ancestors, plain-http sources and typos, honouring nonces and 'strict-dynamic', with a 0-100 risk score and A-F grade. |
 
 ## Running any project
 
