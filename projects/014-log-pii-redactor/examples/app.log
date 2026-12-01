@@ -1,0 +1,6 @@
+2026-12-01T09:14:02Z INFO  login ok user=alice@example.com ip=203.0.113.42
+2026-12-01T09:14:09Z WARN  retry payment card=4111 1111 1111 1111 order=78812
+2026-12-01T09:15:31Z DEBUG POST /api/login password=hunter2 ip=203.0.113.42
+2026-12-01T09:16:05Z INFO  refund to GB82 WEST 1234 5698 7654 32 for alice@example.com
+2026-12-01T09:16:40Z DEBUG Authorization: Bearer demo0token0not0real0abc123
+2026-12-01T09:17:12Z INFO  build 1.2.3 order=78812 latency_ms=184 ip=198.51.100.7
