@@ -22,6 +22,7 @@ Each project lives in its own folder under [`projects/`](projects/) with source 
 | 012 | 2026-11-29 | [Dataset Poisoning Detector](projects/012-dataset-poisoning-detector/) | AI/ML | Audits a labelled text CSV before training for backdoor trigger tokens, conflicting duplicates and label-flip suspects using TF-IDF k-NN votes, with row numbers and a 0-100 risk score. |
 | 013 | 2026-11-30 | [CSP Header Auditor](projects/013-csp-header-auditor/) | Security | Offline Content-Security-Policy auditor that flags 'unsafe-inline'/'unsafe-eval' scripts, wildcard and CDN-gadget sources, missing object-src/base-uri/frame-ancestors, plain-http sources and typos, honouring nonces and 'strict-dynamic', with a 0-100 risk score and A-F grade. |
 | 014 | 2026-12-01 | [Log PII Redactor](projects/014-log-pii-redactor/) | Python Tooling | Scrubs logs before sharing: e-mails, IPs, Luhn-valid cards and mod-97-valid IBANs become stable HMAC pseudonyms, passwords, bearer tokens and JWTs are masked, with a per-kind report and a --check CI gate. |
+| 015 | 2026-12-03 | [Model Pickle Scanner](projects/015-model-pickle-scanner/) | AI Security | Checks .pkl and PyTorch .pt model files for load-time code execution without unpickling: emulates the opcode stack to recover every import (incl. STACK_GLOBAL via the memo), flags os/subprocess/eval-style calls, with a 0-100 risk score and CI exit codes. |
 
 ## Running any project
 
