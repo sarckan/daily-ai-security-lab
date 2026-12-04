@@ -1,0 +1,25 @@
+{
+  "forbid": [
+    {
+      "name": "backups-immutable",
+      "action": "s3:Delete*",
+      "resource": "arn:aws:s3:::backups/*"
+    },
+    {
+      "name": "iam-needs-mfa",
+      "action": "iam:*",
+      "mfa": false
+    },
+    {
+      "name": "ci-only-internal",
+      "principal": "role/ci",
+      "action": "s3:Put*",
+      "outside_ip": "10.0.0.0/8"
+    },
+    {
+      "name": "devs-no-backups",
+      "principal": "role/dev*",
+      "resource": "arn:aws:s3:::backups/*"
+    }
+  ]
+}
