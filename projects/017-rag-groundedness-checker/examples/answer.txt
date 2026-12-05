@@ -1,0 +1,6 @@
+Acme VPN rotates session keys every 60 minutes.
+Keys are derived with HKDF-SHA256 from an X25519 key exchange.
+Logs are kept for 30 days.
+Admin accounts need multi-factor authentication.
+Logs include user IP addresses.
+The service was audited by Deloitte in 2025.

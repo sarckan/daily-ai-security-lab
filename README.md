@@ -24,6 +24,7 @@ Each project lives in its own folder under [`projects/`](projects/) with source 
 | 014 | 2026-12-01 | [Log PII Redactor](projects/014-log-pii-redactor/) | Python Tooling | Scrubs logs before sharing: e-mails, IPs, Luhn-valid cards and mod-97-valid IBANs become stable HMAC pseudonyms, passwords, bearer tokens and JWTs are masked, with a per-kind report and a --check CI gate. |
 | 015 | 2026-12-03 | [Model Pickle Scanner](projects/015-model-pickle-scanner/) | AI Security | Checks .pkl and PyTorch .pt model files for load-time code execution without unpickling: emulates the opcode stack to recover every import (incl. STACK_GLOBAL via the memo), flags os/subprocess/eval-style calls, with a 0-100 risk score and CI exit codes. |
 | 016 | 2026-12-04 | [Access Policy Prover](projects/016-access-policy-prover/) | Security | Proves security properties of IAM-style Allow/Deny policies with the Z3 SMT solver (wildcards, MFA, source-IP CIDRs): every property is PROVED for all requests or VIOLATED with a concrete counterexample, plus dead and redundant statements. |
+| 017 | 2026-12-05 | [RAG Groundedness Checker](projects/017-rag-groundedness-checker/) | AI/ML | Checks every sentence of an LLM answer against its retrieved context: clause-level evidence matching plus number, negation and unknown-entity checks give SUPPORTED / PARTIAL / UNSUPPORTED / CONTRADICTED verdicts and a 0-100 groundedness score with CI exit codes. |
 
 ## Running any project
 
