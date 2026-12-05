@@ -1,0 +1,98 @@
+{
+  "secrets": [
+    "demo-secret-2026",
+    "demo-secret-2025"
+  ],
+  "tolerance": 300,
+  "requests": [
+    {
+      "id": "evt-001",
+      "note": "fresh delivery, current secret",
+      "headers": {
+        "Webhook-Signature": "t=1796899958,v1=b0123b47a2b6083589f00359ed879887ef80b8de97e2b21c6e9a09e2378f67c9"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":4200,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-002",
+      "note": "sha256= header + timestamp header",
+      "headers": {
+        "X-Signature-256": "sha256=5d0fd3328b1eb2744cc31ca03929861c8fa9b020e5d6c69a8a9bce9e256c377b",
+        "Webhook-Timestamp": "1796899990"
+      },
+      "body": "{\"event\":\"order.shipped\",\"order\":\"A-1042\",\"amount\":0,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-003",
+      "note": "sender still on the previous secret",
+      "headers": {
+        "Webhook-Signature": "t=1796899995,v1=4511a72e4d88e9eaf44304f5aff4a46f69c3c4eed9bd4136a84a0603fd84c77e"
+      },
+      "body": "{\"event\":\"refund.created\",\"order\":\"A-1042\",\"amount\":1500,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-004",
+      "note": "evt-001 captured and sent again",
+      "headers": {
+        "Webhook-Signature": "t=1796899958,v1=b0123b47a2b6083589f00359ed879887ef80b8de97e2b21c6e9a09e2378f67c9"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":4200,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-005",
+      "note": "amount edited after signing",
+      "headers": {
+        "Webhook-Signature": "t=1796899958,v1=b0123b47a2b6083589f00359ed879887ef80b8de97e2b21c6e9a09e2378f67c9"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":9900,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-006",
+      "note": "old capture replayed 15 min later",
+      "headers": {
+        "Webhook-Signature": "t=1796899100,v1=78aa8e8840c58ce7f4598077ad76e306b2829901496e2f17043944fd12376cdf"
+      },
+      "body": "{\"event\":\"refund.created\",\"order\":\"A-1042\",\"amount\":1500,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-007",
+      "note": "timestamp pushed into the future",
+      "headers": {
+        "Webhook-Signature": "t=1796900600,v1=69e79f1a308d94c114dc2a659b2c9f6bbb6577adc436bea4a69dc63456fa469e"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":4200,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-008",
+      "note": "forged with a guessed secret",
+      "headers": {
+        "Webhook-Signature": "t=1796899997,v1=fc1323d9faaff65ac23403210c0901aefa397567851579aaceb3ababc9fab633"
+      },
+      "body": "{\"event\":\"refund.created\",\"order\":\"A-1042\",\"amount\":1500,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-009",
+      "note": "sha256= without a timestamp",
+      "headers": {
+        "X-Signature-256": "sha256=617399892de224bd6f66b89b035e626986c2d405aa627eaf3c36dec379077080"
+      },
+      "body": "{\"event\":\"order.shipped\",\"order\":\"A-1042\",\"amount\":0,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-010",
+      "note": "broken header",
+      "headers": {
+        "Webhook-Signature": "t=yesterday,v1=abc"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":4200,\"currency\":\"EUR\"}"
+    },
+    {
+      "id": "evt-011",
+      "note": "no signature at all",
+      "headers": {
+        "Content-Type": "application/json"
+      },
+      "body": "{\"event\":\"payment.succeeded\",\"order\":\"A-1042\",\"amount\":4200,\"currency\":\"EUR\"}"
+    }
+  ]
+}
