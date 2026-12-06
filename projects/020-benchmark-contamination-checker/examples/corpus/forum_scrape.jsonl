@@ -1,0 +1,3 @@
+{"id": "post-118", "text": "Anyone else hate trick questions in job interviews? Last week I got this one: A farmer has 17 sheep. All but 9 run away through a hole in the fence. How many sheep does the farmer have left? Explain why the obvious subtraction gives the wrong answer. Answer: 9, because all but 9 means that exactly 9 sheep stayed behind. I said 8 and felt silly."}
+{"id": "post-204", "text": "Quick tip: converting a list to a set removes duplicates, and calling sorted on the result gives you a new list. Sorting is usually the expensive part of that pipeline."}
+{"id": "post-377", "text": "My kid's homework asked about rectangles and perimeters today. I had forgotten how to set up the two equations, so we drew it out on paper together."}

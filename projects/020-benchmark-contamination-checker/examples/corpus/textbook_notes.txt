@@ -1,0 +1,5 @@
+Chapter 3: Intuition and reflection.
+
+A bat and a ball together cost 1.10 dollars. The bat costs exactly one dollar more than the ball does. How much is the ball? The answer is 5 cents, since the bat then costs 1.05 dollars and the total is 1.10 dollars.
+
+Most people answer 10 cents at first. Writing the problem as two equations makes the mistake easy to spot.
