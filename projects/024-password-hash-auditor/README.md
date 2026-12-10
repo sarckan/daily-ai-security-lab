@@ -1,4 +1,4 @@
-# 019 · Password Hash Auditor
+# 024 · Password Hash Auditor
 
 ▶ **Watch the 30-second demo:** [demo.mp4](demo.mp4)
 
@@ -33,7 +33,7 @@ Exit codes: `0` PASS, `1` WARN, `2` FAIL, `3` file not found.
 ## How to run
 
 ```bash
-cd projects/019-password-hash-auditor
+cd projects/024-password-hash-auditor
 python hash_auditor.py examples/users.txt
 python hash_auditor.py examples/users.txt --json
 python -m pytest -q
