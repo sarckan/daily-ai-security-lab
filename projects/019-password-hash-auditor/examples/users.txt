@@ -1,0 +1,10 @@
+# demo user:hash dump (synthetic, no real accounts)
+alice:$argon2id$v=19$m=19456,t=2,p=1$Fj1mybGUS4U3hdKniTemnw$C2ckZzrpxiUy1Agy2MrhmVHQdzdqx2JGRPw16gPo9T0
+bob:$2b$12$79t0V.dJB5u3MfO6i3xjT52klDHYlzK5G53AU1hHIOT1i5MX6G0R/
+carol:$2b$08$vjDreYfmFBhYGXj5Pnfli07FaRD4MKf5unotV2oK3yDsJm1s4sDjf
+dave:pbkdf2_sha256$100000$Qx7pLm2Vn9Rk$WtBbZgx6xOk26G3Ci09fpV7iIZCzk2PWxDGJQuKtxL8=
+erin:$6$rounds=5000$hJawCTT6LJC1DPnd$ChWQdjN2OH3lxarLcfPq4a3kF2NWG9Ovh8q3E0BaldLxzPbR4V7Jhx2G.cIgd8Swf50APKU0Ag8odlVHkBNHEJ
+frank:$1$4GCJu8lt$phRNFDsVMp8re5LYCTgvmA
+grace:2e49d77248f05d5b9c0fa6467dc50fea
+heidi:2e49d77248f05d5b9c0fa6467dc50fea
+svc_backup:*
