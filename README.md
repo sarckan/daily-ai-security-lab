@@ -32,6 +32,7 @@ Each project lives in its own folder under [`projects/`](projects/) with source 
 | 022 | 2026-12-08 | [SSH Server Config Auditor](projects/022-sshd-config-auditor/) | Security | Audits an OpenSSH sshd_config offline the way sshd reads it (first value wins, Match blocks, OpenSSH defaults for absent keywords): 15 hardening rules from root/empty-password login to weak ciphers, KEX, MACs and host keys, with line numbers, a 0-100 risk score, an A-F grade and CI exit codes. |
 | 023 | 2026-12-09 | [Classifier Calibration Checker](projects/023-calibration-checker/) | AI/ML | Checks whether a binary classifier's probabilities can be trusted: reliability bins, ECE/MCE, Brier score with the Murphy decomposition, an ASCII reliability diagram and a temperature-scaling fix with ECE before and after. |
 | 024 | 2026-12-10 | [Password Hash Auditor](projects/024-password-hash-auditor/) | Security | Audits stored password hashes without cracking them: identifies argon2/bcrypt/scrypt/PBKDF2/crypt/LDAP/raw-hex formats, checks cost parameters against OWASP minimums, flags shared hashes, and rates each account STRONG/LEGACY/WEAK/BROKEN with a 0-100 risk score and CI exit codes. |
+| 025 | 2026-12-17 | [ReDoS Checker](projects/025-redos-checker/) | Python Tooling | Finds regexes in Python code that can backtrack catastrophically: builds a position automaton for every `re.*` pattern, searches it for exponential and polynomial ambiguity and prints the input that triggers the slowdown with exact path counts, with `--json` output and CI exit codes. |
 
 ## Running any project
 
