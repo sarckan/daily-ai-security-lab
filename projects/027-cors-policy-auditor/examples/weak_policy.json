@@ -1,0 +1,10 @@
+{
+  "trusted": ["shop.example"],
+  "allow_origins": ["https://shop.example", "null"],
+  "allow_origin_regex": "https://.*shop.example",
+  "regex_mode": "match",
+  "allow_credentials": true,
+  "allow_methods": ["*"],
+  "expose_headers": ["Authorization"],
+  "max_age": 604800
+}

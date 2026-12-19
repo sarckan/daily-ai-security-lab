@@ -1,0 +1,11 @@
+{
+  "trusted": ["shop.example"],
+  "allow_origins": ["https://shop.example", "https://admin.shop.example"],
+  "allow_origin_regex": "^https://[a-z0-9-]+\\.shop\\.example$",
+  "regex_mode": "fullmatch",
+  "allow_credentials": true,
+  "allow_methods": ["GET", "POST"],
+  "allow_headers": ["Content-Type"],
+  "expose_headers": ["X-Request-Id"],
+  "max_age": 600
+}
