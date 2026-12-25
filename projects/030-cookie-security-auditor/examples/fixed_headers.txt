@@ -1,0 +1,4 @@
+HTTP/1.1 200 OK
+Set-Cookie: __Host-sessionid=Vt3kQ9zLm2Xp8RwN5sYb7JcF4hGd6EaU; Secure; HttpOnly; Path=/; SameSite=Lax; Max-Age=28800
+Set-Cookie: __Host-csrf=7d1f0c2a9b8e4f6a0c3e5b7d9f1a2c4e; Secure; Path=/; SameSite=Strict
+Set-Cookie: prefs=lang=en; Secure; Path=/; SameSite=Lax

@@ -1,0 +1,8 @@
+HTTP/1.1 200 OK
+Content-Type: text/html; charset=utf-8
+Set-Cookie: sessionid=48213; Path=/; Domain=.example.com; Max-Age=7776000
+Set-Cookie: __Host-csrf=7d1f0c2a9b8e4f6a; Secure; Path=/app; SameSite=Strict
+Set-Cookie: prefs=role=admin|lang=en; Path=/
+Set-Cookie: tracking=1; Secure; SameSite=None; Domain=ads.other.net
+Set-Cookie: __Host-auth=Vt3kQ9zLm2Xp8RwN5sYb7JcF4hGd6EaU; Secure; HttpOnly; Path=/; SameSite=Lax
+Cache-Control: no-store
