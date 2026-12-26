@@ -1,0 +1,6 @@
+flask==3.0.3
+requests[socks]==2.32.3
+numpy>=1.26
+scikit-learn==1.5.0
+python-dateutil==2.9.0 ; python_version >= "3.11"
+-r dev-requirements.txt

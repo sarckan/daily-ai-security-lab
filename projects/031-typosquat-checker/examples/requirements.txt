@@ -1,0 +1,14 @@
+# web service dependencies
+flask==3.0.3
+reqeusts==2.31.0
+numpy>=1.26
+pandas==2.2.2
+djang0==5.0.6
+scikitlearn==1.5.0
+colorama==0.4.6
+urllib3==2.2.2
+pandas-python==0.1.0
+torchh==2.3.1
+numpу==1.26.4  # the last letter is Cyrillic
+python-dateutil==2.9.0
+requests-toolbelt==1.0.0
