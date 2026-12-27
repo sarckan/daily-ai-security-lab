@@ -1,0 +1,7 @@
+Security teams often need a straightforward method to verify where a piece of text came from. The primary issue is that several tools only guess, and a guess is not a obvious finding. A watermark can help: the writer uses a secret key to create little changes, and anyone who holds the key can later detect the mark quickly.
+
+The idea is important because large language models can produce new text fast. Schools, newsrooms and support desks want to verify that a reply was really made by their own system. Nevertheless, a great watermark must stay strong when someone tries to change a few words. It furthermore must not show any clear pattern to a reader without the key.
+
+Our approach is basic. Each time a word from a synonym group appears, the key and the previous word decide whether that choice is green. The instrument keeps track of green words and runs a statistical examine. Ordinary text is typically green half of the time, so a big excess of green words is a obvious signal. That finding is hard to get by chance, and the danger of a false alarm is small.
+
+Maybe the entire idea sounds hard, but it is basic to use and to test carefully. Seek it on your own data and think about which threat you need to shield against.
