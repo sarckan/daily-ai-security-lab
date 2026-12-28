@@ -1,0 +1,57 @@
+{
+ "version": 1,
+ "algo": "HMAC-SHA256",
+ "ratchet_every": 100,
+ "lines": 12,
+ "entries": [
+  {
+   "d": "c362e6f6249b29573fa025ebcb461d0b",
+   "m": "ada09cb086a194d3eee81b4084e02058"
+  },
+  {
+   "d": "aea3eac6ffd27472e2f7646dae99dd7b",
+   "m": "8699d338ae85187b1672b9eb56b4af5c"
+  },
+  {
+   "d": "58b310ad95784d8f9b4ab6f11cd58bb4",
+   "m": "9939f6985154d6cde33ed6403af4f14d"
+  },
+  {
+   "d": "ff1bfe75c4de69912e51fdd9088676b9",
+   "m": "cf30e56fad6e54a149028c1ffb48b23a"
+  },
+  {
+   "d": "e1ea5f9e7aee2924bf7019de8cc76797",
+   "m": "b61461e4deb0be2d7adefa18efc7e00f"
+  },
+  {
+   "d": "870ff5258d417f03a5750087eebc391f",
+   "m": "0f2c264e50c57ec07a65f71196b736d5"
+  },
+  {
+   "d": "8d1a6c79ee162af38d437cfb2be49a1b",
+   "m": "854624cfe8053ba4892c3e392d688b0a"
+  },
+  {
+   "d": "eb4ddc502144b9c0c5e7f1638e722964",
+   "m": "23eb7cce63bfaaf0cbe0c9cacf602537"
+  },
+  {
+   "d": "14a4794bfc728ec676a41dd155652568",
+   "m": "327cb265cc98c45c7ae6c3b643ff3c06"
+  },
+  {
+   "d": "1cdd81aaf88e1510edd9bcee3af27624",
+   "m": "20ef563e0dc523db6acb4cf446390021"
+  },
+  {
+   "d": "231c5de3ef04a91f331a5bfbd4f59c8c",
+   "m": "0a96976065d05aac5a5f0e0472f4bd2d"
+  },
+  {
+   "d": "8b461f98d7aebb514ceeb5969d841d66",
+   "m": "8d1b3c62e8feb0ec6333e778359218a6"
+  }
+ ],
+ "head": "d16ebcad88dc19875f33d08d66930abf61d9c22c92e0186c61364c9b5401df35"
+}

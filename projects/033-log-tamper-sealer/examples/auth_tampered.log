@@ -1,0 +1,11 @@
+Dec 28 08:01:12 web01 sshd[1201]: Accepted publickey for deploy from 198.51.100.7 port 51022
+Dec 28 08:14:40 web01 sudo: deploy : COMMAND=/usr/bin/systemctl restart nginx
+Dec 28 09:02:03 web01 sshd[1388]: Failed password for root from 203.0.113.45 port 40112
+Dec 28 09:02:05 web01 sshd[1388]: Failed password for root from 203.0.113.45 port 40112
+Dec 28 09:02:09 web01 sshd[1388]: Failed password for admin from 203.0.113.45 port 40118
+Dec 28 09:02:14 web01 sshd[1391]: Accepted publickey for deploy from 198.51.100.7 port 40121
+Dec 28 09:04:02 web01 sudo: admin : COMMAND=/usr/bin/curl -o /tmp/x http://203.0.113.45/x
+Dec 28 09:05:47 web01 sshd[1391]: Disconnected from user admin 203.0.113.45 port 40121
+Dec 28 10:20:11 web01 sshd[1502]: Accepted publickey for deploy from 198.51.100.7 port 52990
+Dec 28 10:20:30 web01 sshd[1502]: session opened for user deploy
+Dec 28 10:21:05 web01 sudo: deploy : COMMAND=/usr/bin/journalctl -u nginx
