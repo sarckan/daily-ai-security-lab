@@ -1,0 +1,9 @@
+# Example lock file for a small web service (fictional "acme-*" packages)
+acme-http==2.4.1
+Acme_YAML==5.3            # not normalised on purpose: matches "acme-yaml"
+acme-crypto==3.0.0rc1     # a release candidate is older than 3.0.0
+acme-template==3.1.4
+acme-auth==1.9.0.post1
+acme-parser==0.9.2
+acme-cache==4.0.0
+acme-log>=1.2             # not pinned: cannot be checked

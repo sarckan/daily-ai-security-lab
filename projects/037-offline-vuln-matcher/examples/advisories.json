@@ -1,0 +1,55 @@
+[
+  {
+    "id": "DLAB-2027-0001",
+    "summary": "Header injection via CRLF in redirect URLs",
+    "database_specific": {"severity": "LOW"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-http"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "2.5.0"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0002",
+    "summary": "yaml.load() constructs arbitrary Python objects",
+    "database_specific": {"severity": "CRITICAL"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-yaml"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "5.4"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0003",
+    "summary": "Nonce reuse in AES-GCM helper",
+    "database_specific": {"severity": "MODERATE"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-crypto"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "2.1.0"}, {"fixed": "3.0.0"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0004",
+    "summary": "Sandbox escape through format_map",
+    "database_specific": {"severity": "HIGH"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-template"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"fixed": "3.1.3"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0005",
+    "summary": "Session fixation after password reset",
+    "database_specific": {"severity": "HIGH"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-auth"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [
+                      {"introduced": "1.0"}, {"fixed": "1.9.1"},
+                      {"introduced": "2.0"}, {"fixed": "2.0.3"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0006",
+    "summary": "Unbounded recursion on nested input (no fix released)",
+    "database_specific": {"severity": "MODERATE"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-parser"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "0"}, {"last_affected": "0.9.3"}]}]}]
+  },
+  {
+    "id": "DLAB-2027-0007",
+    "summary": "Cache poisoning via unkeyed header",
+    "database_specific": {"severity": "HIGH"},
+    "affected": [{"package": {"ecosystem": "PyPI", "name": "acme-cache"},
+                  "ranges": [{"type": "ECOSYSTEM", "events": [{"introduced": "2.0"}, {"fixed": "3.2.0"}]}]},
+                 {"package": {"ecosystem": "npm", "name": "acme-cache"},
+                  "ranges": [{"type": "SEMVER", "events": [{"introduced": "0"}, {"fixed": "9.9.9"}]}]}]
+  }
+]
